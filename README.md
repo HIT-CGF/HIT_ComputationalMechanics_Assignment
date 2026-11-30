@@ -6,8 +6,11 @@
 
 ## 项目结构
 ├── docs      # 报告
-├── figures   # 图片
-├── input     # 输入 txt 算例文件
-├── output    # 输出结果
-└── src       # 求解代码、notebook
 
+├── figures   # 图片
+
+├── input     # 输入 txt 算例文件
+
+├── output    # 输出结果
+
+└── src       # 求解代码、notebook
